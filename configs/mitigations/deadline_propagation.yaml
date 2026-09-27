@@ -1,0 +1,7 @@
+name: deadline_propagation
+description: >
+  Every hop forwards the caller's remaining time budget (X-Deadline-Budget-Ms).
+  App and DB queues drop work whose caller has already given up, instead of
+  doing it anyway; clients stop retrying once their own deadline has passed.
+mitigations:
+  deadline_propagation: true

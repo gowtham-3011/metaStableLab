@@ -1,0 +1,16 @@
+name: phase3
+description: >
+  Phase 3 validation on the REAL system: spike points on both sides of the
+  boundary predicted by the simulator and the fluid model. The same grid is
+  swept densely in the simulator (experiments.sweep); these runs check that
+  the real system agrees where it matters, near the tipping point.
+seeds: [1, 2]
+variants:
+  - {tag: m1.3_d10, scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 1.3, duration_s: 10}]}}
+  - {tag: m1.5_d2,  scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 1.5, duration_s: 2}]}}
+  - {tag: m1.5_d5,  scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 1.5, duration_s: 5}]}}
+  - {tag: m1.5_d10, scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 1.5, duration_s: 10}]}}
+  - {tag: m2.0_d0.5, scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 0.5}]}}
+  - {tag: m2.0_d1,  scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 1}]}}
+  - {tag: m2.0_d3,  scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 3}]}}
+  - {tag: m3.0_d0.5, scenarios: [spike], scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 3.0, duration_s: 0.5}]}}

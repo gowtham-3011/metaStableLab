@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__load_shedding__s1",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "load_shedding",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 5.25
+}

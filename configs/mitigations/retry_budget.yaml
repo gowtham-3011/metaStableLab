@@ -1,0 +1,6 @@
+name: retry_budget
+description: >
+  Client and gateway each hold a token bucket: every request deposits 0.1
+  tokens, every retry costs 1, so retries are capped at about 10% of traffic.
+mitigations:
+  retry_budget: true

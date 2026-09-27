@@ -1,0 +1,10 @@
+name: steady
+description: 'No trigger. Constant open-loop load at 70% of measured capacity, to
+  show that the baseline system is stable when nothing goes wrong.
+
+  '
+duration_s: 90
+warmup_s: 15
+base_load: 0.7
+events: []
+base_rate: 219.66527196652717

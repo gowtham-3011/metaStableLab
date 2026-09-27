@@ -1,0 +1,19 @@
+{
+  "run_id": "spike__deadline_propagation__s1__20260922-001329",
+  "spec": {
+    "run_id": "spike__deadline_propagation__s1__20260922-001329",
+    "seed": 1,
+    "duration_s": 110,
+    "base_rate": 219.66527196652717,
+    "segments": [
+      {
+        "start_s": 35,
+        "end_s": 45,
+        "rate": 439.33054393305434
+      }
+    ],
+    "drain_s": 9.2,
+    "record": true
+  },
+  "start_unix": 1790016211.2900858
+}

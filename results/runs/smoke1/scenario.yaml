@@ -1,0 +1,10 @@
+name: smoke
+duration_s: 30
+warmup_s: 5
+base_load: 0.7
+events:
+- at_s: 10
+  kind: spike
+  multiplier: 2.0
+  duration_s: 5
+base_rate: 219.66527196652717

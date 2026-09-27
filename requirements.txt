@@ -1,0 +1,10 @@
+# Python side of the lab: runner, simulator, model, analysis, dashboard.
+# (The services are Go; see services/go.mod.)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+PyYAML>=6.0
+requests>=2.31
+streamlit>=1.37
+pytest>=8.0

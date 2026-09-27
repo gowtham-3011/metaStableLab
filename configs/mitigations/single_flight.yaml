@@ -1,0 +1,7 @@
+name: single_flight
+description: >
+  Each app replica coalesces concurrent DB fetches for the same key into one
+  query (request coalescing), so a cold cache does not become a thundering
+  herd of duplicate queries.
+mitigations:
+  single_flight: true

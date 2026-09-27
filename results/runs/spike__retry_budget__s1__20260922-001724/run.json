@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__retry_budget__s1__20260922-001724",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "retry_budget",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016446.2327802,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

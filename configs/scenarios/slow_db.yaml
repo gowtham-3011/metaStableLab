@@ -1,0 +1,11 @@
+name: slow_db
+description: >
+  Slow-database episode: DB service time is multiplied by 10 for 10 s
+  (compaction, lock contention, noisy neighbour). App workers block on DB
+  calls, so even cache hits queue up. Does the system recover when the DB
+  is fast again?
+duration_s: 110
+warmup_s: 15
+base_load: 0.7
+events:
+  - {at_s: 35, kind: db_slowdown, factor: 10, duration_s: 10}

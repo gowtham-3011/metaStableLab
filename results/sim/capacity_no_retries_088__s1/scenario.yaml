@@ -1,0 +1,6 @@
+name: capacity_no_retries_088
+duration_s: 40
+warmup_s: 10
+base_load: 0.88
+events: []
+base_rate: 276.1506276150628

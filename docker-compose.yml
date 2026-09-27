@@ -1,0 +1,112 @@
+# Metastable Failure Lab: the multi-service system.
+#
+#   loadgen -> gateway -> app-N -> cache
+#                         app-N -> faultproxy:18100 -> db
+#   faultproxy:18000 is also the control API for every fault, including
+#   crashing/restarting a replica (it calls the replica's /admin/crash).
+#
+# Start:  python -m experiments.cluster up        (or: docker compose up -d --build)
+# Stop:   python -m experiments.cluster down
+#
+# Every container has CPU and memory limits. Capacities in this lab are
+# synthetic (slots / service time, see configs/system.yaml). The limits make
+# sure a container is never CPU-starved by its neighbours, so the synthetic
+# capacity stays the binding constraint and results do not depend on what
+# else your laptop is doing. They are deliberately generous: a CPU quota that
+# is too tight causes CFS throttling pauses, a failure mode we do not want
+# to mix in. During a retry storm about 2,000 attempts/s flow through the
+# gateway and the app replicas. With 1 CPU each the gateway was measured at
+# 100% (throttled) during a storm, which added a second, unintended bottleneck,
+# so gateway, replicas and loadgen get headroom. Quotas are upper bounds, not
+# reservations; the idle spares (app-4, app-5) use almost nothing.
+#
+# Ports bind to 127.0.0.1 only; nothing is reachable from your network.
+# Replicas app-4 and app-5 are provisioned but idle: they are only used by
+# the scale-out experiment (gateway.replicas_active).
+
+x-lab: &lab
+  image: metastable-lab:latest
+  build: ./services
+  volumes:
+    - ./configs:/configs:ro
+  restart: "no"
+  cpus: 1.0
+  mem_limit: 256m
+  environment:
+    LOG_LEVEL: info
+
+x-app: &app
+  <<: *lab
+  cpus: 2.0
+  depends_on: [cache, faultproxy]
+
+services:
+  db:
+    <<: *lab
+    command: ["/bin/db", "--addr", ":18070", "--config", "/configs/system.yaml"]
+    ports: ["127.0.0.1:18070:18070"]
+
+  cache:
+    <<: *lab
+    command: ["/bin/cache", "--addr", ":18060", "--config", "/configs/system.yaml"]
+    ports: ["127.0.0.1:18060:18060"]
+
+  faultproxy:
+    <<: *lab
+    command:
+      - /bin/faultproxy
+      - --control=:18000
+      - --cache=http://cache:18060
+      - --routes=db=:18100=http://db:18070
+      - --replicas=app-1=http://app-1:18081,app-2=http://app-2:18082,app-3=http://app-3:18083,app-4=http://app-4:18084,app-5=http://app-5:18085
+    ports: ["127.0.0.1:18000:18000"]
+    depends_on: [db]
+
+  app-1:
+    <<: *app
+    command: ["/bin/app", "--name=app-1", "--addr=:18081", "--config=/configs/system.yaml",
+              "--cache=http://cache:18060", "--db=http://faultproxy:18100"]
+    ports: ["127.0.0.1:18081:18081"]
+  app-2:
+    <<: *app
+    command: ["/bin/app", "--name=app-2", "--addr=:18082", "--config=/configs/system.yaml",
+              "--cache=http://cache:18060", "--db=http://faultproxy:18100"]
+    ports: ["127.0.0.1:18082:18082"]
+  app-3:
+    <<: *app
+    command: ["/bin/app", "--name=app-3", "--addr=:18083", "--config=/configs/system.yaml",
+              "--cache=http://cache:18060", "--db=http://faultproxy:18100"]
+    ports: ["127.0.0.1:18083:18083"]
+  app-4:
+    <<: *app
+    command: ["/bin/app", "--name=app-4", "--addr=:18084", "--config=/configs/system.yaml",
+              "--cache=http://cache:18060", "--db=http://faultproxy:18100"]
+    ports: ["127.0.0.1:18084:18084"]
+  app-5:
+    <<: *app
+    command: ["/bin/app", "--name=app-5", "--addr=:18085", "--config=/configs/system.yaml",
+              "--cache=http://cache:18060", "--db=http://faultproxy:18100"]
+    ports: ["127.0.0.1:18085:18085"]
+
+  gateway:
+    <<: *lab
+    cpus: 3.0
+    command:
+      - /bin/gateway
+      - --addr=:18080
+      - --config=/configs/system.yaml
+      - --upstreams=app-1=http://app-1:18081,app-2=http://app-2:18082,app-3=http://app-3:18083,app-4=http://app-4:18084,app-5=http://app-5:18085
+    ports: ["127.0.0.1:18080:18080"]
+    depends_on: [app-1, app-2, app-3, app-4, app-5]
+
+  loadgen:
+    <<: *lab
+    cpus: 2.0
+    mem_limit: 512m
+    command: ["/bin/loadgen", "--addr=:18090", "--config=/configs/system.yaml",
+              "--target=http://gateway:18080", "--results=/results"]
+    volumes:
+      - ./configs:/configs:ro
+      - ./results:/results
+    ports: ["127.0.0.1:18090:18090"]
+    depends_on: [gateway]

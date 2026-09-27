@@ -1,0 +1,127 @@
+# =============================================================================
+# Metastable Failure Lab - system configuration (the BASELINE, no mitigations)
+# =============================================================================
+# Single source of truth for capacities and policies. The Go services, the
+# discrete-event simulator and the fluid model all read this file; scenario
+# and mitigation files in configs/ are deep-merged on top of it.
+#
+# Capacities are SYNTHETIC on purpose: a server's capacity is
+# (concurrency slots) / (mean service time), enforced with a semaphore and a
+# sleep. That makes capacity a known number that does not depend on how fast
+# your laptop is. (Rejected alternative: burning real CPU per request. More
+# realistic, but capacity would change from machine to machine and runs would
+# not be comparable.)
+#
+# All times are in milliseconds unless the key says otherwise.
+
+seed: 1
+
+# ---------------------------------------------------------------------------
+# Workload: which keys clients ask for. Determines the cache hit rate.
+# ---------------------------------------------------------------------------
+keys:
+  hot_keys: 20000        # size of the cacheable working set
+  zipf_s: 0.6            # popularity skew inside the hot set (0 = uniform)
+  cold_fraction: 0.10    # share of requests for one-off keys that always miss
+                         # the cache, so the warm hit rate is about 90%
+
+# ---------------------------------------------------------------------------
+# Client (the load generator). Deliberately naive, like many real clients:
+# a fixed per-attempt timeout and immediate retries.
+# ---------------------------------------------------------------------------
+client:
+  deadline_ms: 1000        # user-visible deadline: goodput = success within this
+  attempt_timeout_ms: 400  # per-attempt timeout
+  max_attempts: 3          # 1 try + 2 retries
+  circuit_breaker_scope: service  # client-side breaker guards the whole service
+
+# ---------------------------------------------------------------------------
+# Gateway / load balancer. Its retries multiply with the client's, so the
+# worst-case amplification is 3 x 2 = 6 attempts per user request.
+# ---------------------------------------------------------------------------
+gateway:
+  replicas_provisioned: 5  # processes that exist (spares are used for scale-out)
+  replicas_active: 3       # replicas in the load-balancing pool
+  attempt_timeout_ms: 300
+  max_attempts: 2
+  panic_threshold: 0.5     # Envoy-style: if < 50% of replicas look healthy,
+                           # ignore health checks and use all of them.
+                           # 0 = fail closed (reject when none is healthy).
+  health_check:
+    interval_ms: 500
+    timeout_ms: 200
+    unhealthy_threshold: 2   # consecutive failures before ejecting a replica
+    healthy_threshold: 2     # consecutive successes before re-admitting it
+
+# ---------------------------------------------------------------------------
+# App replicas: a fixed worker pool (think thread pool) in front of a queue.
+# A worker is held for the WHOLE request, including cache and DB calls, so a
+# slow database also uses up app capacity (no bulkheads).
+# ---------------------------------------------------------------------------
+app:
+  workers: 4
+  work_ms: 35              # local processing time per request
+  work_dist: exponential   # exponential | constant
+  queue_limit: 200         # deep queue: typical default for thread pools
+  cache_timeout_ms: 50
+  db_timeout_ms: 500       # app -> DB timeout, independent of the caller
+  health_in_queue: true    # health checks wait in the same queue as requests,
+                           # so an overloaded replica looks dead (causes flapping)
+
+# ---------------------------------------------------------------------------
+# Cache: in-memory LRU with a flush endpoint.
+# ---------------------------------------------------------------------------
+cache:
+  capacity: 25000          # holds the hot set plus some one-off keys
+  ttl_ms: 0                # 0 = entries never expire
+
+# ---------------------------------------------------------------------------
+# Database: bounded concurrency, configurable service time, bounded queue.
+# Capacity = slots / service_ms = 4 / 25 ms = 160 queries per second.
+# ---------------------------------------------------------------------------
+db:
+  slots: 4
+  service_ms: 25
+  service_dist: exponential
+  queue_limit: 500
+
+# ---------------------------------------------------------------------------
+# Mitigations: each is a single flag. Their tuning parameters are in
+# `policies` below. configs/mitigations/*.yaml switch these on.
+# ---------------------------------------------------------------------------
+mitigations:
+  deadline_propagation: false  # forward remaining budget, drop expired work
+  backoff_jitter: false        # exponential backoff + full jitter on retries
+  retry_budget: false          # token bucket: retries <= ratio * requests
+  load_shedding: false         # short queues, CoDel-style timeouts, adaptive LIFO
+  circuit_breaker: false       # client-side breaker + app->DB breaker
+  single_flight: false         # coalesce concurrent DB fetches of the same key
+
+policies:
+  backoff:
+    base_ms: 50
+    cap_ms: 1000
+  retry_budget:
+    ratio: 0.1             # each request deposits 0.1 tokens; each retry costs 1
+    burst: 20              # bucket size: short bursts of retries are allowed
+  load_shedding:
+    app_queue_limit: 20    # about 5 queued requests per worker
+    db_queue_limit: 20
+    codel_target_ms: 50    # max time in queue while the queue is congested
+    codel_interval_ms: 200 # congested = queue not empty in this long
+    adaptive_lifo: true    # serve newest first while congested
+  circuit_breaker:
+    window_ms: 2000        # rolling window used to compute the failure ratio
+    min_requests: 20       # do not trip on a handful of samples
+    failure_ratio: 0.5
+    open_ms: 2000          # how long to fail fast before probing
+    half_open_probes: 5    # trial requests allowed while half-open
+  deadline:
+    min_budget_ms: 5       # drop work that has less than this left
+
+# ---------------------------------------------------------------------------
+# Simulator-only parameters (the Go services ignore this block).
+# ---------------------------------------------------------------------------
+sim:
+  hop_latency_ms: 0.4      # one-way network + serialization per hop, measured
+  cache_op_ms: 0.6         # cache GET/SET round trip seen by the app

@@ -1,0 +1,13 @@
+# Build output
+bin/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw per-run data is large (tens of MB per run). It is kept on disk and
+# fully reproducible from the configs; only small per-run metadata
+# (config.yaml, scenario.yaml, run.json, events.json, summary.json) is
+# versioned, next to the aggregated tables and figures.
+results/runs/**/*.csv
+results/sim/**/*.csv
+results/logs/

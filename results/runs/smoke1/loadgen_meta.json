@@ -1,0 +1,19 @@
+{
+  "run_id": "smoke1",
+  "spec": {
+    "run_id": "smoke1",
+    "seed": 1,
+    "duration_s": 30,
+    "base_rate": 219.66527196652717,
+    "segments": [
+      {
+        "start_s": 10,
+        "end_s": 15,
+        "rate": 439.33054393305434
+      }
+    ],
+    "drain_s": 9.2,
+    "record": true
+  },
+  "start_unix": 1790015831.3750403
+}

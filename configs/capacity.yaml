@@ -1,0 +1,10 @@
+capacity_rps: 304.5
+goodput_knee_no_retries_rps: 245.3
+goodput_knee_naive_retries_rps: 245.3
+model_estimate_rps: 313.8
+definition: capacity = peak rate at which the saturated app tier executes requests
+  (server-side); knee = highest offered load with goodput >= 98% of offered (40s runs,
+  10s warm-up discarded)
+measured_with: experiments.find_capacity --backend docker
+measured_on: '2026-09-22'
+curve: results/summary/capacity_curve_real.csv

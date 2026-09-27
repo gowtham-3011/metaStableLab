@@ -1,0 +1,2 @@
+name: none
+description: Baseline. Naive retries at two layers, deep FIFO queues, no deadline awareness.

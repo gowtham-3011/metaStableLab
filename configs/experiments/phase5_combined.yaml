@@ -1,0 +1,27 @@
+name: phase5
+description: >
+  Phase 5. The recommended combination on every scenario (the single
+  mitigations are in phase 4), plus scaling out mid-incident on the
+  unmitigated system: 3 -> 5 app replicas, either early (5 s after the
+  trigger starts, an aggressive autoscaler) or late (15 s after the trigger
+  ended, a typical alert-driven human response).
+seeds: [1, 2, 3]
+matrix:
+  scenarios: [spike, cache_flush, replica_crash, slow_db]
+  mitigations: [recommended]
+variants:
+  - tag: scaleout_early
+    scenarios: [spike]
+    scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10},
+                              {at_s: 40, kind: scale_out, replicas: 5}]}
+  - tag: scaleout_late
+    scenarios: [spike]
+    scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10},
+                              {at_s: 60, kind: scale_out, replicas: 5}]}
+  - tag: scaleout_early
+    scenarios: [cache_flush]
+    scenario_patch: {events: [{at_s: 35, kind: cache_flush}, {at_s: 40, kind: scale_out, replicas: 5}]}
+  - tag: scaleout_early
+    scenarios: [replica_crash]
+    scenario_patch: {events: [{at_s: 35, kind: replica_down, replica: 1, duration_s: 15},
+                              {at_s: 40, kind: scale_out, replicas: 5}]}

@@ -1,0 +1,6 @@
+name: backoff_jitter
+description: >
+  Client and gateway wait uniform(0, min(cap, base * 2^n)) before retry n
+  (exponential backoff with full jitter). Same number of retries, spread out.
+mitigations:
+  backoff_jitter: true

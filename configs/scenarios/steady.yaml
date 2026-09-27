@@ -1,0 +1,8 @@
+name: steady
+description: >
+  No trigger. Constant open-loop load at 70% of measured capacity, to show
+  that the baseline system is stable when nothing goes wrong.
+duration_s: 90
+warmup_s: 15          # discarded from every metric
+base_load: 0.7        # fraction of configs/capacity.yaml capacity_rps
+events: []

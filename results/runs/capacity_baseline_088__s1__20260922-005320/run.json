@@ -1,0 +1,11 @@
+{
+  "run_id": "capacity_baseline_088__s1__20260922-005320",
+  "source": "real",
+  "backend": "docker",
+  "scenario": "capacity_baseline_088",
+  "mitigation": "baseline",
+  "seed": 1,
+  "base_rate": 276.1506276150628,
+  "start_unix": 1790018602.2710137,
+  "trigger_window": null
+}

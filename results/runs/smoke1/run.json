@@ -1,0 +1,14 @@
+{
+  "run_id": "smoke1",
+  "source": "real",
+  "backend": "local",
+  "scenario": "smoke",
+  "mitigation": "none",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790015831.3750403,
+  "trigger_window": [
+    10.0,
+    15.0
+  ]
+}

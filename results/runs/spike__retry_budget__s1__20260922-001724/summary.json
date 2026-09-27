@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__retry_budget__s1__20260922-001724",
+  "scenario": "spike",
+  "mitigation": "retry_budget",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 1.0,
+  "trigger_goodput_frac": 0.046747967479674794,
+  "post_goodput_frac": 0.5232310962648041,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 54.0,
+  "pre_p50_ms": 34.059,
+  "pre_p99_ms": 176.465,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.43686615886833513,
+  "post_amplification": 1.0997570604312177,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 0.0
+}

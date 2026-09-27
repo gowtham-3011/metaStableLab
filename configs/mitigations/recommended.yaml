@@ -1,0 +1,15 @@
+name: recommended
+description: >
+  The combination recommended by Phase 4 (see docs/findings.md): cap retry
+  amplification (retry budget), stop doing work nobody is waiting for
+  (deadline propagation), keep queues short and fresh (load shedding with
+  adaptive LIFO), spread the retries that remain (backoff + jitter), and
+  collapse duplicate cache misses (single-flight). The circuit breaker is
+  left out; see findings for why.
+mitigations:
+  deadline_propagation: true
+  backoff_jitter: true
+  retry_budget: true
+  load_shedding: true
+  circuit_breaker: false
+  single_flight: true

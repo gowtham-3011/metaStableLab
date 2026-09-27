@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__single_flight__s1__20260922-002312",
+  "scenario": "spike",
+  "mitigation": "single_flight",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 0.9990537023894015,
+  "trigger_goodput_frac": 0.05465221318879855,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 39.021,
+  "pre_p99_ms": 196.48,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.6563656147986943,
+  "post_amplification": 3.002125721226845,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 0.0
+}

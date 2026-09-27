@@ -1,0 +1,11 @@
+{
+  "run_id": "capacity_no_retries_105__s1__20260922-004813",
+  "source": "real",
+  "backend": "docker",
+  "scenario": "capacity_no_retries_105",
+  "mitigation": "no_retries",
+  "seed": 1,
+  "base_rate": 329.4979079497908,
+  "start_unix": 1790018295.5696945,
+  "trigger_window": null
+}

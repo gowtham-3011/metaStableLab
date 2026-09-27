@@ -1,0 +1,6 @@
+name: capacity_baseline_097
+duration_s: 40
+warmup_s: 10
+base_load: 0.97
+events: []
+base_rate: 304.3933054393305

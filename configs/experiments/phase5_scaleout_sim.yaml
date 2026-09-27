@@ -1,0 +1,19 @@
+name: scaleout
+description: >
+  Simulator-only extension of the scale-out experiment: how many replicas
+  does it take to escape the collapsed state? (The real system provisions 5.)
+  Replicas are added 15 s after a 2x / 10 s spike ended.
+seeds: [1, 2, 3, 4, 5]
+variants:
+  - {tag: none, scenarios: [spike]}
+  - {tag: to5, scenarios: [spike], overrides: {gateway: {replicas_provisioned: 5}},
+     scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10}, {at_s: 60, kind: scale_out, replicas: 5}]}}
+  - {tag: to8, scenarios: [spike], overrides: {gateway: {replicas_provisioned: 8}},
+     scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10}, {at_s: 60, kind: scale_out, replicas: 8}]}}
+  - {tag: to13, scenarios: [spike], overrides: {gateway: {replicas_provisioned: 13}},
+     scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10}, {at_s: 60, kind: scale_out, replicas: 13}]}}
+  - {tag: to16, scenarios: [spike], overrides: {gateway: {replicas_provisioned: 16}},
+     scenario_patch: {events: [{at_s: 35, kind: spike, multiplier: 2.0, duration_s: 10}, {at_s: 60, kind: scale_out, replicas: 16}]}}
+  - {tag: cf_none, scenarios: [cache_flush]}
+  - {tag: cf_to8, scenarios: [cache_flush], overrides: {gateway: {replicas_provisioned: 8}},
+     scenario_patch: {events: [{at_s: 35, kind: cache_flush}, {at_s: 40, kind: scale_out, replicas: 8}]}}

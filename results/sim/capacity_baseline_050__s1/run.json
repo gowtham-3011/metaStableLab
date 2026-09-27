@@ -1,0 +1,11 @@
+{
+  "run_id": "capacity_baseline_050__s1",
+  "source": "sim",
+  "scenario": "capacity_baseline_050",
+  "mitigation": "baseline",
+  "seed": 1,
+  "base_rate": 156.90376569037656,
+  "start_unix": 0.0,
+  "trigger_window": null,
+  "wall_s": 1.08
+}

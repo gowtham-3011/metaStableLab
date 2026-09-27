@@ -1,0 +1,13 @@
+name: cache_flush
+description: 'The whole cache is flushed at once (restart, bad deploy, eviction storm).
+  Offered load never changes. The trigger is instantaneous; the question is whether
+  the cache can re-warm while the DB is hit by about 10x its usual load.
+
+  '
+duration_s: 110
+warmup_s: 15
+base_load: 0.7
+events:
+- at_s: 35
+  kind: cache_flush
+base_rate: 219.66527196652717

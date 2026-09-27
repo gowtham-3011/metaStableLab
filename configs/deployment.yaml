@@ -1,0 +1,16 @@
+# Where the Python tooling (runner, dashboard) reaches each service.
+# Docker Compose publishes exactly these ports on localhost, and the local-
+# process backend binds the same ones, so this file serves both backends.
+# The 18xxx range avoids clashes with common local services (8080 etc.).
+host: 127.0.0.1
+ports:
+  loadgen: 18090
+  gateway: 18080
+  cache: 18060
+  db: 18070
+  faultproxy: 18000
+  # App replicas, in order (the gateway calls them directly; the fault
+  # proxy crashes/restarts them through their admin endpoint).
+  apps: [18081, 18082, 18083, 18084, 18085]
+  # The fault proxy's data plane sits in front of the database only.
+  faultproxy_db: 18100

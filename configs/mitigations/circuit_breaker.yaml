@@ -1,0 +1,6 @@
+name: circuit_breaker
+description: >
+  A client-side breaker for the whole service and an app-side breaker on DB
+  calls. When failures exceed 50% over 2 s, fail fast for 2 s, then probe.
+mitigations:
+  circuit_breaker: true

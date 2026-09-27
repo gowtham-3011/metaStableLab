@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__backoff_jitter__s1__20260922-001527",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "backoff_jitter",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016328.8767734,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

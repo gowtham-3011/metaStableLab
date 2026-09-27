@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__backoff_jitter__s1__20260922-001527",
+  "scenario": "spike",
+  "mitigation": "backoff_jitter",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 1.0004731488052994,
+  "trigger_goodput_frac": 0.07588075880758807,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.952,
+  "pre_p99_ms": 173.551,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.6343416757344941,
+  "post_amplification": 2.996963255390222,
+  "peak_app_queue": 601.0,
+  "peak_db_queue": 0.0
+}

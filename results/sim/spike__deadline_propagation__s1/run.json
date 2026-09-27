@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__deadline_propagation__s1",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "deadline_propagation",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 6.34
+}

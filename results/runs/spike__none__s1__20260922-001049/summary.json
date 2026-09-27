@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__none__s1__20260922-001049",
+  "scenario": "spike",
+  "mitigation": "none",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 0.9990537023894015,
+  "trigger_goodput_frac": 0.06797651309846432,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 35.749,
+  "pre_p99_ms": 181.856,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.652056583242655,
+  "post_amplification": 3.0045551169146676,
+  "peak_app_queue": 601.0,
+  "peak_db_queue": 0.0
+}

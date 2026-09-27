@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__deadline_propagation__s1__20260922-001329",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "deadline_propagation",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016211.2900858,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

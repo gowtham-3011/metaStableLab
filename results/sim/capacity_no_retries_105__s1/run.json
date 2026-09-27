@@ -1,0 +1,11 @@
+{
+  "run_id": "capacity_no_retries_105__s1",
+  "source": "sim",
+  "scenario": "capacity_no_retries_105",
+  "mitigation": "no_retries",
+  "seed": 1,
+  "base_rate": 329.4979079497908,
+  "start_unix": 0.0,
+  "trigger_window": null,
+  "wall_s": 2.13
+}

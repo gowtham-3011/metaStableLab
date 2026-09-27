@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__load_shedding__s1__20260922-001920",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "load_shedding",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016562.3642108,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

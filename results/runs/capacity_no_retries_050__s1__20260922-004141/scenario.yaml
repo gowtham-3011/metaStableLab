@@ -1,0 +1,6 @@
+name: capacity_no_retries_050
+duration_s: 40
+warmup_s: 10
+base_load: 0.5
+events: []
+base_rate: 156.90376569037656

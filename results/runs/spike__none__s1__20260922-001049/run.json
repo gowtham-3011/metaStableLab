@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__none__s1__20260922-001049",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "none",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016051.4649103,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

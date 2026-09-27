@@ -1,0 +1,7 @@
+name: load_shedding
+description: >
+  Admission control at app and DB: short queues (20), a CoDel-style bound on
+  time in queue while congested, and adaptive LIFO so that under overload the
+  freshest requests are served first.
+mitigations:
+  load_shedding: true

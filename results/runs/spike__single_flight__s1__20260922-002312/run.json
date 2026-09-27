@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__single_flight__s1__20260922-002312",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "single_flight",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016794.6771374,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}

@@ -1,0 +1,22 @@
+name: phase2
+description: >
+  Phase 2. The four triggers on the unmitigated system (3 seeds each), plus
+  ablations that each remove ONE candidate feedback loop, to identify which
+  loop actually sustains the failure:
+    no_retries      - client and gateway make a single attempt
+    shallow_health  - health checks answered immediately (not queued)
+    fail_closed     - gateway rejects when no replica looks healthy (no panic mode)
+seeds: [1, 2, 3]
+matrix:
+  scenarios: [spike, cache_flush, replica_crash, slow_db]
+  mitigations: [none]
+variants:
+  - tag: no_retries
+    scenarios: [spike, cache_flush, replica_crash, slow_db]
+    overrides: {client: {max_attempts: 1}, gateway: {max_attempts: 1}}
+  - tag: shallow_health
+    scenarios: [spike, cache_flush, replica_crash, slow_db]
+    overrides: {app: {health_in_queue: false}}
+  - tag: fail_closed
+    scenarios: [spike, cache_flush, replica_crash, slow_db]
+    overrides: {gateway: {panic_threshold: 0.0}}

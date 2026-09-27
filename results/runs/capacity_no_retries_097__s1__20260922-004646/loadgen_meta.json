@@ -1,0 +1,13 @@
+{
+  "run_id": "capacity_no_retries_097__s1__20260922-004646",
+  "spec": {
+    "run_id": "capacity_no_retries_097__s1__20260922-004646",
+    "seed": 1,
+    "duration_s": 40,
+    "base_rate": 304.3933054393305,
+    "segments": [],
+    "drain_s": 6.4,
+    "record": true
+  },
+  "start_unix": 1790018208.3724089
+}

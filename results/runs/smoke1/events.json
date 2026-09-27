@@ -1,0 +1,9 @@
+[
+  {
+    "at_s": 10,
+    "kind": "spike",
+    "multiplier": 2.0,
+    "duration_s": 5,
+    "fired_s": 10.012
+  }
+]

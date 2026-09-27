@@ -1,0 +1,14 @@
+{
+  "run_id": "slow_db__none__s1",
+  "source": "sim",
+  "scenario": "slow_db",
+  "mitigation": "none",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 11.74
+}

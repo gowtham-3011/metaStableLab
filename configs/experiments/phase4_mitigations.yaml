@@ -1,0 +1,8 @@
+name: phase4
+description: >
+  Phase 4. Every mitigation alone, on every scenario, 3 seeds each.
+seeds: [1, 2, 3]
+matrix:
+  scenarios: [spike, cache_flush, replica_crash, slow_db]
+  mitigations: [deadline_propagation, backoff_jitter, retry_budget, load_shedding,
+                circuit_breaker, single_flight]

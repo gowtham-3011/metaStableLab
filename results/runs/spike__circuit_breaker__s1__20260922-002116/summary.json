@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__circuit_breaker__s1__20260922-002116",
+  "scenario": "spike",
+  "mitigation": "circuit_breaker",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 0.9992902767920511,
+  "trigger_goodput_frac": 0.20121951219512196,
+  "post_goodput_frac": 0.9987853021560886,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 1.0,
+  "pre_p50_ms": 36.035,
+  "pre_p99_ms": 186.174,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.16317736670293798,
+  "post_amplification": 1.0,
+  "peak_app_queue": 598.0,
+  "peak_db_queue": 0.0
+}

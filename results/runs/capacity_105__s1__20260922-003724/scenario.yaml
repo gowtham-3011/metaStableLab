@@ -1,0 +1,6 @@
+name: capacity_105
+duration_s: 40
+warmup_s: 10
+base_load: 1.05
+events: []
+base_rate: 329.4979079497908

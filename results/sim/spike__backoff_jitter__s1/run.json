@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__backoff_jitter__s1",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "backoff_jitter",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 14.63
+}

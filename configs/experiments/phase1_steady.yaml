@@ -1,0 +1,8 @@
+name: phase1
+description: >
+  Phase 1. Steady open-loop load at 70% of measured capacity with no
+  trigger: the baseline system is stable when nothing goes wrong.
+seeds: [1, 2, 3]
+matrix:
+  scenarios: [steady]
+  mitigations: [none, recommended]

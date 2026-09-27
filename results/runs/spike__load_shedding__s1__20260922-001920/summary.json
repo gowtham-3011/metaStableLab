@@ -1,0 +1,21 @@
+{
+  "run_id": "spike__load_shedding__s1__20260922-001920",
+  "scenario": "spike",
+  "mitigation": "load_shedding",
+  "seed": 1,
+  "source": "real",
+  "base_rate": 219.66527196652717,
+  "pre_goodput_frac": 0.9992902767920511,
+  "trigger_goodput_frac": 0.6750225835591689,
+  "post_goodput_frac": 0.9990889766170665,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 35.999,
+  "pre_p99_ms": 176.739,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.05963003264417845,
+  "post_amplification": 1.0,
+  "peak_app_queue": 60.0,
+  "peak_db_queue": 0.0
+}

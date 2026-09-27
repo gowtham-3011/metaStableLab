@@ -1,0 +1,14 @@
+{
+  "run_id": "spike__circuit_breaker__s1__20260922-002116",
+  "source": "real",
+  "backend": "local",
+  "scenario": "spike",
+  "mitigation": "circuit_breaker",
+  "seed": 1,
+  "base_rate": 219.66527196652717,
+  "start_unix": 1790016678.5626364,
+  "trigger_window": [
+    35.0,
+    45.0
+  ]
+}
