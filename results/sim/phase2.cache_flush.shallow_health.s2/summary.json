@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.cache_flush.shallow_health.s2",
+  "scenario": "cache_flush",
+  "mitigation": "shallow_health",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.5804878048780487,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.037,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.6528847587337873,
+  "post_amplification": 2.9939500079605157,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 3.0
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.slow_db.load_shedding.s1",
+  "scenario": "slow_db",
+  "mitigation": "load_shedding",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.000934361130577,
+  "trigger_goodput_frac": 0.7491780178487553,
+  "post_goodput_frac": 0.9996807151979565,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 34.511,
+  "pre_p99_ms": 181.928,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.022778136967225346,
+  "post_amplification": 1.0,
+  "peak_app_queue": 60.0,
+  "peak_db_queue": 4.0
+}

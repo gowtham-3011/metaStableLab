@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.cache_flush.fail_closed.s3",
+  "scenario": "cache_flush",
+  "mitigation": "fail_closed",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9997732940376332,
+  "trigger_goodput_frac": 0.5388349514563107,
+  "post_goodput_frac": 0.06935881627620222,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.592,
+  "pre_p99_ms": 191.085,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.675824712082764,
+  "post_amplification": 2.87654130702836,
+  "peak_app_queue": 467.0,
+  "peak_db_queue": 4.0
+}

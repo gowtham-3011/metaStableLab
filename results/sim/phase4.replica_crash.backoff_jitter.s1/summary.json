@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.replica_crash.backoff_jitter.s1",
+  "scenario": "replica_crash",
+  "mitigation": "backoff_jitter",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0007007708479327,
+  "trigger_goodput_frac": 0.08902170493865996,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 34.536,
+  "pre_p99_ms": 185.789,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5399612075396628,
+  "post_amplification": 3.000159974404095,
+  "peak_app_queue": 601.0,
+  "peak_db_queue": 0.0
+}

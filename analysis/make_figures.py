@@ -100,7 +100,7 @@ def phase2() -> None:
         plots.dot_plot(agg, "post_goodput_frac", rows, ordered_scenarios(agg), FIG / f"fig2_ablation_{source}.png",
                        f"Which feedback loop sustains the failure? Remove one at a time ({source})",
                        "goodput after trigger")
-        (SUM / f"phase2_{source}.md").write_text(outcome_table(agg))
+        (SUM / f"phase2_{source}.md").write_text(outcome_table(agg), encoding="utf-8")
     log.info("phase 2 figures done")
 
 
@@ -235,8 +235,8 @@ def phase4() -> None:
         df = df[df["mitigation"].isin(PHASE4_ROWS + ["recommended"])]
         agg = aggregate(df)
         agg.to_csv(SUM / f"phase4_{source}.csv", index=False)
-        (SUM / f"phase4_{source}.md").write_text(outcome_table(agg))
-        (SUM / f"phase4_costs_{source}.md").write_text(cost_table(agg))
+        (SUM / f"phase4_{source}.md").write_text(outcome_table(agg), encoding="utf-8")
+        (SUM / f"phase4_costs_{source}.md").write_text(cost_table(agg), encoding="utf-8")
         rows = [r for r in PHASE4_ROWS + ["recommended"] if r in set(agg["mitigation"])]
         scen = ordered_scenarios(agg)
         plots.dot_plot(agg, "post_goodput_frac", rows, scen, FIG / f"fig4_goodput_after_{source}.png",
@@ -296,13 +296,13 @@ def phase5() -> None:
         if not df.empty:
             df = df[df["mitigation"].isin(["none", "scaleout_early", "scaleout_late", "recommended"])]
             agg = aggregate(df)
-            (SUM / f"phase5_{source}.md").write_text(outcome_table(agg))
+            (SUM / f"phase5_{source}.md").write_text(outcome_table(agg), encoding="utf-8")
             agg.to_csv(SUM / f"phase5_{source}.csv", index=False)
     sim = collect("sim", "scaleout.")
     if not sim.empty:
         agg = aggregate(sim)
         agg.to_csv(SUM / "scaleout_sim.csv", index=False)
-        (SUM / "scaleout_sim.md").write_text(outcome_table(agg))
+        (SUM / "scaleout_sim.md").write_text(outcome_table(agg), encoding="utf-8")
     log.info("phase 5 figures done")
 
 

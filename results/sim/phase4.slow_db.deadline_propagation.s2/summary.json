@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.slow_db.deadline_propagation.s2",
+  "scenario": "slow_db",
+  "mitigation": "deadline_propagation",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0,
+  "trigger_goodput_frac": 0.7666826692270763,
+  "post_goodput_frac": 1.0003152585119799,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 35.665,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.0,
+  "post_amplification": 1.00015762925599,
+  "peak_app_queue": 222.0,
+  "peak_db_queue": 24.0
+}

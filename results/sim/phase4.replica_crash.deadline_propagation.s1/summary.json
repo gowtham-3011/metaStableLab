@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.replica_crash.deadline_propagation.s1",
+  "scenario": "replica_crash",
+  "mitigation": "deadline_propagation",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.20572507077697388,
+  "post_goodput_frac": 0.9982402815549513,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 178.922,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.013726562888546278,
+  "post_amplification": 1.0,
+  "peak_app_queue": 241.0,
+  "peak_db_queue": 0.0
+}

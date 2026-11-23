@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.replica_crash.fail_closed.s2",
+  "scenario": "replica_crash",
+  "mitigation": "fail_closed",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.15206349206349207,
+  "post_goodput_frac": 0.9998422215209846,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 1.0,
+  "pre_p50_ms": 35.977,
+  "pre_p99_ms": 185.248,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.13685832132385828,
+  "post_amplification": 1.0,
+  "peak_app_queue": 377.0,
+  "peak_db_queue": 0.0
+}

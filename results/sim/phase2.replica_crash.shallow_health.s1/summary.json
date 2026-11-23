@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.replica_crash.shallow_health.s1",
+  "scenario": "replica_crash",
+  "mitigation": "shallow_health",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.09027996225228059,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 178.922,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.61913761376635,
+  "post_amplification": 3.0035194368900977,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 0.0
+}

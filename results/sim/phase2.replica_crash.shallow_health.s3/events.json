@@ -1,0 +1,9 @@
+[
+  {
+    "at_s": 35,
+    "kind": "replica_down",
+    "replica": 1,
+    "duration_s": 15,
+    "fired_s": 35.0
+  }
+]

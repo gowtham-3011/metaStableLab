@@ -1,0 +1,14 @@
+{
+  "run_id": "phase5.replica_crash.recommended.s3",
+  "source": "sim",
+  "scenario": "replica_crash",
+  "mitigation": "recommended",
+  "seed": 3,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    50.0
+  ],
+  "wall_s": 4.66
+}

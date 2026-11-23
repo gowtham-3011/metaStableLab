@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.slow_db.backoff_jitter.s3",
+  "scenario": "slow_db",
+  "mitigation": "backoff_jitter",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9997732940376332,
+  "trigger_goodput_frac": 0.06855025474756832,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.592,
+  "pre_p99_ms": 191.085,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5946710911575249,
+  "post_amplification": 2.999688133478871,
+  "peak_app_queue": 601.0,
+  "peak_db_queue": 8.0
+}

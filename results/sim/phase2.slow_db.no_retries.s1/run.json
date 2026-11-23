@@ -1,0 +1,14 @@
+{
+  "run_id": "phase2.slow_db.no_retries.s1",
+  "source": "sim",
+  "scenario": "slow_db",
+  "mitigation": "no_retries",
+  "seed": 1,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 3.54
+}

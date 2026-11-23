@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.spike.scaleout_late.s1",
+  "scenario": "spike",
+  "mitigation": "scaleout_late",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.08623548922056384,
+  "post_goodput_frac": 0.024359178474765163,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 179.981,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5521263233446977,
+  "post_amplification": 2.9557395319216684,
+  "peak_app_queue": 1000.0,
+  "peak_db_queue": 0.0
+}

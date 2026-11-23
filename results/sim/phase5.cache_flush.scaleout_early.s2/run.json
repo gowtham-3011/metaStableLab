@@ -1,0 +1,14 @@
+{
+  "run_id": "phase5.cache_flush.scaleout_early.s2",
+  "source": "sim",
+  "scenario": "cache_flush",
+  "mitigation": "scaleout_early",
+  "seed": 2,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    35.0
+  ],
+  "wall_s": 15.75
+}

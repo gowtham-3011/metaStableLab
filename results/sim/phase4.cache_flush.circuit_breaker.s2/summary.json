@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.cache_flush.circuit_breaker.s2",
+  "scenario": "cache_flush",
+  "mitigation": "circuit_breaker",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.5804878048780487,
+  "post_goodput_frac": 0.2861009393408693,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.037,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5054912289420067,
+  "post_amplification": 0.6717083266995701,
+  "peak_app_queue": 557.0,
+  "peak_db_queue": 7.0
+}

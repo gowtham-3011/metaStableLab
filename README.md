@@ -10,10 +10,30 @@ mitigations actually work and what each one costs.
 > though demand is back to 70%. Nothing is broken, but the system is stuck
 > in a second stable state that its own retries keep alive.
 
-![Traffic spike on the unmitigated system](results/figures/fig2_timeline_spike.png)
+![Goodput per scenario and mitigation (simulator, 3 seeds)](results/figures/fig4_grid_sim.png)
+
+*Goodput as a share of offered load, per trigger (columns) and mitigation (rows), from the simulator. The top row is the
+failure: goodput collapses during the trigger (grey band) and never returns, though demand is back to 70% of capacity.*
 
 <!-- RESULTS:START -->
-*(Results are filled in by the experiments; see [docs/findings.md](docs/findings.md).)*
+## Results
+
+**Provenance first:** every trigger-and-recovery result below is from the **simulator** (3 seeds per cell). The
+real multi-process system was run for the **capacity ramp only**; the real-system campaigns have not been run
+(see [docs/findings.md](docs/findings.md) section 0, including one claim in `guarantees.md` this leaves unverified).
+
+| finding | result |
+|---|---|
+| Metastable failure reproduces under all 4 triggers | goodput **0%** after the trigger, **3/3 seeds**, every scenario |
+| Retry amplification sustains 3 of the 4 failures | removing retries restores 97-100% goodput for spike, replica crash and slow DB, **but not for cache flush** (0%, a different loop) |
+| Backoff + jitter alone, and single-flight alone | **no effect** (0% after, 3/3 metastable) |
+| Only load shedding and the combination handle all 4 triggers | combination: 100 / 85 / 100 / 100% goodput after; 0/3 metastable |
+| Cost of the combination | 0% rejected in normal operation, no measurable latency change; 2-8% rejected over a whole run vs 57-65% unmitigated |
+| Scaling out after the collapse | does not help at the real system's 5 replicas; needs >= 8 and plateaus at 67%; never helps the cache flush |
+| Simulator vs real system (capacity) | matches below 80% load; the simulator's cliff is **3-6 points of load too late** (real 85-88%, sim 91%) |
+| Fluid model vs simulator | agree on the boundary's shape; **disagree on deadline propagation** (the model does not represent it) |
+
+Full tables, caveats and the negative results: [docs/findings.md](docs/findings.md).
 <!-- RESULTS:END -->
 
 ## Architecture

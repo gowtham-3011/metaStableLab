@@ -1,0 +1,13 @@
+[
+  {
+    "at_s": 35,
+    "kind": "cache_flush",
+    "fired_s": 35.0
+  },
+  {
+    "at_s": 40,
+    "kind": "scale_out",
+    "replicas": 5,
+    "fired_s": 40.0
+  }
+]

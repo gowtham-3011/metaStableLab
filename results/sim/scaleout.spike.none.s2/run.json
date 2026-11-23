@@ -1,0 +1,14 @@
+{
+  "run_id": "scaleout.spike.none.s2",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "none",
+  "seed": 2,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 14.01
+}

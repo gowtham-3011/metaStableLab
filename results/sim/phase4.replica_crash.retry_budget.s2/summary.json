@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.replica_crash.retry_budget.s2",
+  "scenario": "replica_crash",
+  "mitigation": "retry_budget",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.47015873015873016,
+  "post_goodput_frac": 0.6577784790154623,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 37.0,
+  "pre_p50_ms": 35.926,
+  "pre_p99_ms": 185.248,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.21353674899368882,
+  "post_amplification": 1.0998737772167877,
+  "peak_app_queue": 148.0,
+  "peak_db_queue": 0.0
+}

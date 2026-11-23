@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.spike.load_shedding.s3",
+  "scenario": "spike",
+  "mitigation": "load_shedding",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0,
+  "trigger_goodput_frac": 0.6936644233000696,
+  "post_goodput_frac": 0.9996896819239721,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 35.944,
+  "pre_p99_ms": 183.426,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.05519437441953032,
+  "post_amplification": 1.0006206361520558,
+  "peak_app_queue": 60.0,
+  "peak_db_queue": 0.0
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.slow_db.fail_closed.s2",
+  "scenario": "slow_db",
+  "mitigation": "fail_closed",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.09889582333173308,
+  "post_goodput_frac": 1.0007881462799495,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 2.0,
+  "pre_p50_ms": 35.977,
+  "pre_p99_ms": 185.248,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.11355165730755852,
+  "post_amplification": 1.0,
+  "peak_app_queue": 588.0,
+  "peak_db_queue": 27.0
+}

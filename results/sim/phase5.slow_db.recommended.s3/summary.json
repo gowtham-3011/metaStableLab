@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.slow_db.recommended.s3",
+  "scenario": "slow_db",
+  "mitigation": "recommended",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.001133529811834,
+  "trigger_goodput_frac": 0.7526632700324224,
+  "post_goodput_frac": 1.0006237330422578,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 36.586,
+  "pre_p99_ms": 187.073,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.02439976576224868,
+  "post_amplification": 1.0001559332605645,
+  "peak_app_queue": 39.0,
+  "peak_db_queue": 9.0
+}

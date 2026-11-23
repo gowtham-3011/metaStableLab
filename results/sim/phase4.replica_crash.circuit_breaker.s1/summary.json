@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.replica_crash.circuit_breaker.s1",
+  "scenario": "replica_crash",
+  "mitigation": "circuit_breaker",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.370242214532872,
+  "post_goodput_frac": 0.9984002559590466,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 3.0,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 178.922,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.12015715919828915,
+  "post_amplification": 1.0,
+  "peak_app_queue": 341.0,
+  "peak_db_queue": 0.0
+}

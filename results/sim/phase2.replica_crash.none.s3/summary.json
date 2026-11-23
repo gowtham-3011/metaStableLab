@@ -1,0 +1,21 @@
+{
+  "run_id": "phase2.replica_crash.none.s3",
+  "scenario": "replica_crash",
+  "mitigation": "none",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9997732940376332,
+  "trigger_goodput_frac": 0.12239263803680982,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.574,
+  "pre_p99_ms": 187.073,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5626097989459301,
+  "post_amplification": 2.9967467079783114,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 0.0
+}

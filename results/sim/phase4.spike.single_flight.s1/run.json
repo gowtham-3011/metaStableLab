@@ -1,0 +1,14 @@
+{
+  "run_id": "phase4.spike.single_flight.s1",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "single_flight",
+  "seed": 1,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 15.62
+}

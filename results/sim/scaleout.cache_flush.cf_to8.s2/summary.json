@@ -1,0 +1,21 @@
+{
+  "run_id": "scaleout.cache_flush.cf_to8.s2",
+  "scenario": "cache_flush",
+  "mitigation": "cf_to8",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.5804878048780487,
+  "post_goodput_frac": 0.008438146791912116,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.037,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.4033692789345525,
+  "post_amplification": 2.9737302977232924,
+  "peak_app_queue": 1601.0,
+  "peak_db_queue": 17.0
+}

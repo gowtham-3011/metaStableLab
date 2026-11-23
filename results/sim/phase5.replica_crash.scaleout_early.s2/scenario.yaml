@@ -1,0 +1,18 @@
+name: replica_crash
+description: 'One of three app replicas crashes and restarts 15 s later. At 70% utilisation
+  the two survivors are pushed to about 105% (N+1 planning at work). The question
+  is whether the fleet recovers once the replica is back.
+
+  '
+duration_s: 110
+warmup_s: 15
+base_load: 0.7
+events:
+- at_s: 35
+  kind: replica_down
+  replica: 1
+  duration_s: 15
+- at_s: 40
+  kind: scale_out
+  replicas: 5
+base_rate: 213.14999999999998

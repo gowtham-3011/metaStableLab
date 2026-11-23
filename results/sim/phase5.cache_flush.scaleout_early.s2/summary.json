@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.cache_flush.scaleout_early.s2",
+  "scenario": "cache_flush",
+  "mitigation": "scaleout_early",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.5804878048780487,
+  "post_goodput_frac": 0.006209202356312689,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.037,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5524027232520002,
+  "post_amplification": 2.984397388950804,
+  "peak_app_queue": 1000.0,
+  "peak_db_queue": 9.0
+}

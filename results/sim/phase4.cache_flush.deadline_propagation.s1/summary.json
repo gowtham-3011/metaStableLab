@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.cache_flush.deadline_propagation.s1",
+  "scenario": "cache_flush",
+  "mitigation": "deadline_propagation",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.7009803921568627,
+  "post_goodput_frac": 0.22483328040647824,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 179.981,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 4.973392350922564e-05,
+  "post_amplification": 2.6424261670371547,
+  "peak_app_queue": 313.0,
+  "peak_db_queue": 5.0
+}

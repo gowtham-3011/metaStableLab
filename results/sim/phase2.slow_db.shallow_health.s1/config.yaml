@@ -1,0 +1,68 @@
+seed: 1
+keys:
+  hot_keys: 20000
+  zipf_s: 0.6
+  cold_fraction: 0.1
+client:
+  deadline_ms: 1000
+  attempt_timeout_ms: 400
+  max_attempts: 3
+  circuit_breaker_scope: service
+gateway:
+  replicas_provisioned: 5
+  replicas_active: 3
+  attempt_timeout_ms: 300
+  max_attempts: 2
+  panic_threshold: 0.5
+  health_check:
+    interval_ms: 500
+    timeout_ms: 200
+    unhealthy_threshold: 2
+    healthy_threshold: 2
+app:
+  workers: 4
+  work_ms: 35
+  work_dist: exponential
+  queue_limit: 200
+  cache_timeout_ms: 50
+  db_timeout_ms: 500
+  health_in_queue: false
+cache:
+  capacity: 25000
+  ttl_ms: 0
+db:
+  slots: 4
+  service_ms: 25
+  service_dist: exponential
+  queue_limit: 500
+mitigations:
+  deadline_propagation: false
+  backoff_jitter: false
+  retry_budget: false
+  load_shedding: false
+  circuit_breaker: false
+  single_flight: false
+policies:
+  backoff:
+    base_ms: 50
+    cap_ms: 1000
+  retry_budget:
+    ratio: 0.1
+    burst: 20
+  load_shedding:
+    app_queue_limit: 20
+    db_queue_limit: 20
+    codel_target_ms: 50
+    codel_interval_ms: 200
+    adaptive_lifo: true
+  circuit_breaker:
+    window_ms: 2000
+    min_requests: 20
+    failure_ratio: 0.5
+    open_ms: 2000
+    half_open_probes: 5
+  deadline:
+    min_budget_ms: 5
+sim:
+  hop_latency_ms: 0.4
+  cache_op_ms: 0.6

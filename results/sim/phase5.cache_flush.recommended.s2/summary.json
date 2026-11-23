@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.cache_flush.recommended.s2",
+  "scenario": "cache_flush",
+  "mitigation": "recommended",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9995308468214872,
+  "trigger_goodput_frac": 0.7024390243902439,
+  "post_goodput_frac": 0.8571883458048082,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 26.0,
+  "pre_p50_ms": 35.564,
+  "pre_p99_ms": 189.998,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.0772747602246186,
+  "post_amplification": 1.0947301385129757,
+  "peak_app_queue": 56.0,
+  "peak_db_queue": 5.0
+}

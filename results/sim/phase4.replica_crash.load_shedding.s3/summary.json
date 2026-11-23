@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.replica_crash.load_shedding.s3",
+  "scenario": "replica_crash",
+  "mitigation": "load_shedding",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0,
+  "trigger_goodput_frac": 0.9285276073619632,
+  "post_goodput_frac": 1.0004647560030984,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 35.944,
+  "pre_p99_ms": 184.0,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.010052703494046458,
+  "post_amplification": 1.0,
+  "peak_app_queue": 40.0,
+  "peak_db_queue": 0.0
+}

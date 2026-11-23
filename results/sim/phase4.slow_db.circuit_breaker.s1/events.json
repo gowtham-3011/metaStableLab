@@ -1,0 +1,9 @@
+[
+  {
+    "at_s": 35,
+    "kind": "db_slowdown",
+    "factor": 10,
+    "duration_s": 10,
+    "fired_s": 35.0
+  }
+]

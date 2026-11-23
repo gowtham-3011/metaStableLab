@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.spike.deadline_propagation.s2",
+  "scenario": "spike",
+  "mitigation": "deadline_propagation",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0,
+  "trigger_goodput_frac": 0.15324675324675324,
+  "post_goodput_frac": 1.0,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 1.0,
+  "pre_p50_ms": 35.665,
+  "pre_p99_ms": 185.982,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.010431123248421902,
+  "post_amplification": 1.0001575547502757,
+  "peak_app_queue": 578.0,
+  "peak_db_queue": 1.0
+}

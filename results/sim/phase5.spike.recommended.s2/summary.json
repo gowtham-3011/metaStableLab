@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.spike.recommended.s2",
+  "scenario": "spike",
+  "mitigation": "recommended",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9995308468214872,
+  "trigger_goodput_frac": 0.6989374262101535,
+  "post_goodput_frac": 1.00110288325193,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 35.542,
+  "pre_p99_ms": 189.011,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.055916192863858176,
+  "post_amplification": 1.0001575547502757,
+  "peak_app_queue": 39.0,
+  "peak_db_queue": 0.0
+}

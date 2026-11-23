@@ -1,0 +1,14 @@
+{
+  "run_id": "phase4.replica_crash.retry_budget.s3",
+  "source": "sim",
+  "scenario": "replica_crash",
+  "mitigation": "retry_budget",
+  "seed": 3,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    50.0
+  ],
+  "wall_s": 6.0
+}

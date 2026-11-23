@@ -1,0 +1,21 @@
+{
+  "run_id": "phase5.replica_crash.recommended.s1",
+  "scenario": "replica_crash",
+  "mitigation": "recommended",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0011679514132212,
+  "trigger_goodput_frac": 0.8757470902799622,
+  "post_goodput_frac": 0.9993601023836186,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 0.0,
+  "pre_p50_ms": 34.058,
+  "pre_p99_ms": 198.407,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.018650221315959618,
+  "post_amplification": 1.0003199488081906,
+  "peak_app_queue": 28.0,
+  "peak_db_queue": 0.0
+}

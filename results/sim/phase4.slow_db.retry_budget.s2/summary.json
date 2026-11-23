@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.slow_db.retry_budget.s2",
+  "scenario": "slow_db",
+  "mitigation": "retry_budget",
+  "seed": 2,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0002345765892564,
+  "trigger_goodput_frac": 0.04800768122899664,
+  "post_goodput_frac": 0.7436948297604036,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 22.0,
+  "pre_p50_ms": 35.977,
+  "pre_p99_ms": 185.248,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.23107886498037072,
+  "post_amplification": 1.060529634300126,
+  "peak_app_queue": 599.0,
+  "peak_db_queue": 23.0
+}

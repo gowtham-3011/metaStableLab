@@ -1,0 +1,14 @@
+{
+  "run_id": "scaleout.spike.to5.s4",
+  "source": "sim",
+  "scenario": "spike",
+  "mitigation": "to5",
+  "seed": 4,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    45.0
+  ],
+  "wall_s": 18.96
+}

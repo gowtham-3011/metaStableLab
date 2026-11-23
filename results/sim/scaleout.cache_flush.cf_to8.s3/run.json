@@ -1,0 +1,14 @@
+{
+  "run_id": "scaleout.cache_flush.cf_to8.s3",
+  "source": "sim",
+  "scenario": "cache_flush",
+  "mitigation": "cf_to8",
+  "seed": 3,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    35.0
+  ],
+  "wall_s": 16.4
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": "phase2.replica_crash.none.s3",
+  "source": "sim",
+  "scenario": "replica_crash",
+  "mitigation": "none",
+  "seed": 3,
+  "base_rate": 213.14999999999998,
+  "start_unix": 0.0,
+  "trigger_window": [
+    35.0,
+    50.0
+  ],
+  "wall_s": 11.66
+}

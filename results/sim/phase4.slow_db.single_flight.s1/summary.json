@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.slow_db.single_flight.s1",
+  "scenario": "slow_db",
+  "mitigation": "single_flight",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.0014015416958655,
+  "trigger_goodput_frac": 0.07092531705025834,
+  "post_goodput_frac": 0.0,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 34.683,
+  "pre_p99_ms": 181.562,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.6213756403242652,
+  "post_amplification": 3.0003192848020435,
+  "peak_app_queue": 600.0,
+  "peak_db_queue": 3.0
+}

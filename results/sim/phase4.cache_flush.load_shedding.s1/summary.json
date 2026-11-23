@@ -1,0 +1,21 @@
+{
+  "run_id": "phase4.cache_flush.load_shedding.s1",
+  "scenario": "cache_flush",
+  "mitigation": "load_shedding",
+  "seed": 1,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 1.000934361130577,
+  "trigger_goodput_frac": 0.7205882352941176,
+  "post_goodput_frac": 0.8869482375357256,
+  "metastable": false,
+  "recovered": true,
+  "recovery_s": 22.0,
+  "pre_p50_ms": 34.522,
+  "pre_p99_ms": 180.022,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.05157407867906699,
+  "post_amplification": 1.5868529691965703,
+  "peak_app_queue": 59.0,
+  "peak_db_queue": 5.0
+}

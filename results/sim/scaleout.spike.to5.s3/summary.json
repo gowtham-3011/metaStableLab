@@ -1,0 +1,21 @@
+{
+  "run_id": "scaleout.spike.to5.s3",
+  "scenario": "spike",
+  "mitigation": "to5",
+  "seed": 3,
+  "source": "sim",
+  "base_rate": 213.14999999999998,
+  "pre_goodput_frac": 0.9997732940376332,
+  "trigger_goodput_frac": 0.0733348804827106,
+  "post_goodput_frac": 0.02916989914662529,
+  "metastable": true,
+  "recovered": false,
+  "recovery_s": NaN,
+  "pre_p50_ms": 36.574,
+  "pre_p99_ms": 187.073,
+  "pre_rejected_frac": 0.0,
+  "rejected_frac": 0.5499093361638141,
+  "post_amplification": 2.9546935608999223,
+  "peak_app_queue": 1000.0,
+  "peak_db_queue": 0.0
+}
